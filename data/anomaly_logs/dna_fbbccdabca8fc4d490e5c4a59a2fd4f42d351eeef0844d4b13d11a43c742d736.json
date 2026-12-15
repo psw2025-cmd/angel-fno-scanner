@@ -1,0 +1,951 @@
+{
+  "captured_at": "2026-12-15T12:35:32.683480+05:30",
+  "contracts": [
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:58",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 386295.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.37297969,
+      "symboltoken": "52784",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625500CE",
+      "underlying": "NIFTY",
+      "volume": 3560050.0,
+      "volume_oi_ratio": 9.21588423
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:58",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 16266055.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 6.06060606,
+      "symboltoken": "52785",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625500PE",
+      "underlying": "NIFTY",
+      "volume": 280766460.0,
+      "volume_oi_ratio": 17.26088225
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:59",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 196560.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.38183396,
+      "symboltoken": "52786",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625550CE",
+      "underlying": "NIFTY",
+      "volume": 1420250.0,
+      "volume_oi_ratio": 7.2255291
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:00",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 8286460.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 5.71428571,
+      "symboltoken": "52787",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625550PE",
+      "underlying": "NIFTY",
+      "volume": 216132930.0,
+      "volume_oi_ratio": 26.08266135
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:02",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 1014390.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.31262212,
+      "symboltoken": "52788",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625600CE",
+      "underlying": "NIFTY",
+      "volume": 9433580.0,
+      "volume_oi_ratio": 9.2997565
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:02",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 14777490.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 4.87804878,
+      "symboltoken": "52789",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625600PE",
+      "underlying": "NIFTY",
+      "volume": 359907925.0,
+      "volume_oi_ratio": 24.3551459
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:03",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 839605.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.2853067,
+      "symboltoken": "52791",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625650CE",
+      "underlying": "NIFTY",
+      "volume": 9010625.0,
+      "volume_oi_ratio": 10.73198111
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:04",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 10352420.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 4.25531915,
+      "symboltoken": "52794",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625650PE",
+      "underlying": "NIFTY",
+      "volume": 353740075.0,
+      "volume_oi_ratio": 34.16979556
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:05",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 1815450.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.30311135,
+      "symboltoken": "52796",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625700CE",
+      "underlying": "NIFTY",
+      "volume": 55645980.0,
+      "volume_oi_ratio": 30.65134264
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:05",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 16015025.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 3.50877193,
+      "symboltoken": "52797",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625700PE",
+      "underlying": "NIFTY",
+      "volume": 556921820.0,
+      "volume_oi_ratio": 34.77495789
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:06",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 1330550.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.28111147,
+      "symboltoken": "52800",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625750CE",
+      "underlying": "NIFTY",
+      "volume": 72773480.0,
+      "volume_oi_ratio": 54.69428432
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:07",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 13231855.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 2.73972603,
+      "symboltoken": "52801",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625750PE",
+      "underlying": "NIFTY",
+      "volume": 503259120.0,
+      "volume_oi_ratio": 38.0339053
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:07",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 5750550.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.27510316,
+      "symboltoken": "52802",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625800CE",
+      "underlying": "NIFTY",
+      "volume": 299424450.0,
+      "volume_oi_ratio": 52.06883689
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:08",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 28577510.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 1.6,
+      "symboltoken": "52803",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625800PE",
+      "underlying": "NIFTY",
+      "volume": 838924645.0,
+      "volume_oi_ratio": 29.35611413
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:09",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 7177755.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.29651594,
+      "symboltoken": "52812",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625850CE",
+      "underlying": "NIFTY",
+      "volume": 442446875.0,
+      "volume_oi_ratio": 61.64140111
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:10",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 26743015.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.88105727,
+      "symboltoken": "52813",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625850PE",
+      "underlying": "NIFTY",
+      "volume": 725235680.0,
+      "volume_oi_ratio": 27.11869548
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:11",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 24836695.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.16652789,
+      "symboltoken": "52814",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625900CE",
+      "underlying": "NIFTY",
+      "volume": 847430740.0,
+      "volume_oi_ratio": 34.12010898
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:11",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 29776955.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.4040404,
+      "symboltoken": "52815",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625900PE",
+      "underlying": "NIFTY",
+      "volume": 790441600.0,
+      "volume_oi_ratio": 26.54541406
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:12",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 24950315.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.27309968,
+      "symboltoken": "52816",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625950CE",
+      "underlying": "NIFTY",
+      "volume": 598986765.0,
+      "volume_oi_ratio": 24.00718247
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:13",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 14370460.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.18570102,
+      "symboltoken": "52817",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2625950PE",
+      "underlying": "NIFTY",
+      "volume": 366764060.0,
+      "volume_oi_ratio": 25.5220821
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:13",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 52164450.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.46985121,
+      "symboltoken": "52818",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2626000CE",
+      "underlying": "NIFTY",
+      "volume": 927301505.0,
+      "volume_oi_ratio": 17.77650306
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:14",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 10288330.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.19212296,
+      "symboltoken": "52819",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2626000PE",
+      "underlying": "NIFTY",
+      "volume": 352422655.0,
+      "volume_oi_ratio": 34.25460254
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:15",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 23746450.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.62893082,
+      "symboltoken": "52820",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2626050CE",
+      "underlying": "NIFTY",
+      "volume": 507173225.0,
+      "volume_oi_ratio": 21.35785454
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:16",
+      "expiry": "2026-12-15",
+      "flags": [
+        "VOLUME_OI_RATIO_HIGH_3X_NOT_OI_CHANGE"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 3231865.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.3365115,
+      "symboltoken": "52821",
+      "theta": null,
+      "tradingsymbol": "NIFTY15DEC2626050PE",
+      "underlying": "NIFTY",
+      "volume": 110932835.0,
+      "volume_oi_ratio": 34.32471189
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:16",
+      "expiry": "2026-12-29",
+      "flags": [],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 77580.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 1.08902531,
+      "symboltoken": "59834",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659000CE",
+      "underlying": "BANKNIFTY",
+      "volume": 8940.0,
+      "volume_oi_ratio": 0.11523589
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:14",
+      "expiry": "2026-12-29",
+      "flags": [],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 656760.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.44642857,
+      "symboltoken": "59835",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659000PE",
+      "underlying": "BANKNIFTY",
+      "volume": 305460.0,
+      "volume_oi_ratio": 0.46510141
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:57",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 2430.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 5.63686197,
+      "symboltoken": "59836",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659100CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:09",
+      "expiry": "2026-12-29",
+      "flags": [
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 14760.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 4.80961924,
+      "symboltoken": "59837",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659100PE",
+      "underlying": "BANKNIFTY",
+      "volume": 15600.0,
+      "volume_oi_ratio": 1.05691057
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:25",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 2100.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 8.22592929,
+      "symboltoken": "59838",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659200CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:09",
+      "expiry": "2026-12-29",
+      "flags": [],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 19290.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 2.734375,
+      "symboltoken": "59839",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659200PE",
+      "underlying": "BANKNIFTY",
+      "volume": 6180.0,
+      "volume_oi_ratio": 0.32037325
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:20",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 1950.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 6.56507139,
+      "symboltoken": "59840",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659300CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:57",
+      "expiry": "2026-12-29",
+      "flags": [
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 10680.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 6.35785649,
+      "symboltoken": "59843",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659300PE",
+      "underlying": "BANKNIFTY",
+      "volume": 22650.0,
+      "volume_oi_ratio": 2.12078652
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:21",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 2010.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 13.88735434,
+      "symboltoken": "59844",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659400CE",
+      "underlying": "BANKNIFTY",
+      "volume": 30.0,
+      "volume_oi_ratio": 0.01492537
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:21",
+      "expiry": "2026-12-29",
+      "flags": [
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 14070.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 4.72440945,
+      "symboltoken": "59845",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659400PE",
+      "underlying": "BANKNIFTY",
+      "volume": 12180.0,
+      "volume_oi_ratio": 0.86567164
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:22",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 36420.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 1.33592288,
+      "symboltoken": "59846",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659500CE",
+      "underlying": "BANKNIFTY",
+      "volume": 1620.0,
+      "volume_oi_ratio": 0.04448105
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:20",
+      "expiry": "2026-12-29",
+      "flags": [],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 200400.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.66334992,
+      "symboltoken": "59847",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659500PE",
+      "underlying": "BANKNIFTY",
+      "volume": 244920.0,
+      "volume_oi_ratio": 1.22215569
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:22",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 2610.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 5.85244131,
+      "symboltoken": "59848",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659600CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:22",
+      "expiry": "2026-12-29",
+      "flags": [],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 19950.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 1.89873418,
+      "symboltoken": "59849",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659600PE",
+      "underlying": "BANKNIFTY",
+      "volume": 33930.0,
+      "volume_oi_ratio": 1.70075188
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:57",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 5580.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 11.48075669,
+      "symboltoken": "59850",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659700CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:58",
+      "expiry": "2026-12-29",
+      "flags": [],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 12630.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 2.66272189,
+      "symboltoken": "59851",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659700PE",
+      "underlying": "BANKNIFTY",
+      "volume": 23130.0,
+      "volume_oi_ratio": 1.83135392
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:22",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 3180.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 10.22823659,
+      "symboltoken": "59852",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659800CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:22",
+      "expiry": "2026-12-29",
+      "flags": [
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 20310.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 4.98220641,
+      "symboltoken": "59853",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659800PE",
+      "underlying": "BANKNIFTY",
+      "volume": 19620.0,
+      "volume_oi_ratio": 0.96602659
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:58",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 14700.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 13.60208999,
+      "symboltoken": "59854",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659900CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:58",
+      "expiry": "2026-12-29",
+      "flags": [
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 18120.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 7.45762712,
+      "symboltoken": "59855",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2659900PE",
+      "underlying": "BANKNIFTY",
+      "volume": 21300.0,
+      "volume_oi_ratio": 1.17549669
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:29",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 211320.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 0.51178964,
+      "symboltoken": "53240",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2660000CE",
+      "underlying": "BANKNIFTY",
+      "volume": 7890.0,
+      "volume_oi_ratio": 0.03733674
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:30",
+      "expiry": "2026-12-29",
+      "flags": [],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 808380.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 0.73891626,
+      "symboltoken": "53241",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2660000PE",
+      "underlying": "BANKNIFTY",
+      "volume": 696480.0,
+      "volume_oi_ratio": 0.861575
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:34:58",
+      "expiry": "2026-12-29",
+      "flags": [
+        "VOLUME_OI_RATIO_LOW_005",
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 8670.0,
+      "oi_change_pct": null,
+      "option_type": "CE",
+      "spread_pct": 6.02400561,
+      "symboltoken": "59856",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2660100CE",
+      "underlying": "BANKNIFTY",
+      "volume": 0.0,
+      "volume_oi_ratio": 0.0
+    },
+    {
+      "broker_exchange_timestamp": "15-Dec-2026 12:35:00",
+      "expiry": "2026-12-29",
+      "flags": [
+        "WIDE_SPREAD_3PCT"
+      ],
+      "iv": null,
+      "iv_theta_status": "UNAVAILABLE_NO_VERIFIED_IV_GREEKS_OR_TIME_SERIES",
+      "oi": 16800.0,
+      "oi_change_pct": null,
+      "option_type": "PE",
+      "spread_pct": 4.1691483,
+      "symboltoken": "59866",
+      "theta": null,
+      "tradingsymbol": "BANKNIFTY29DEC2660100PE",
+      "underlying": "BANKNIFTY",
+      "volume": 10290.0,
+      "volume_oi_ratio": 0.6125
+    }
+  ],
+  "limitations": [
+    "IV_AND_THETA_UNAVAILABLE_NO_VERIFIED_INPUT",
+    "TOP_BOTTOM_ARE_OI_ONLY_HYPOTHESES_NOT_CONFIRMED",
+    "VOLUME_OI_RATIO_IS_NOT_OI_DELTA"
+  ],
+  "live_order_authority": 0,
+  "paper_mode": 1,
+  "prediction_hash": "fbbccdabca8fc4d490e5c4a59a2fd4f42d351eeef0844d4b13d11a43c742d736",
+  "schema_version": "OPTION_DNA_V1",
+  "source_hash": "826f4855aab44e22ae0c88e4c933e36243ab2aa7cf8c82a33df5b5fc80ef2325",
+  "structure_watch": [
+    {
+      "confirmed_reversal": false,
+      "expiry": "2026-12-29",
+      "limitation": "Selected strike OI only; no price trend, full-chain breadth or backtested turning-point validation",
+      "selected_ce_oi": 368550.0,
+      "selected_contracts": 24,
+      "selected_pcr": 4.91697192,
+      "selected_pe_oi": 1812150.0,
+      "state": "POTENTIAL_BOTTOM_WATCH_OI_IMBALANCE_ONLY",
+      "underlying": "BANKNIFTY"
+    },
+    {
+      "confirmed_reversal": false,
+      "expiry": "2026-12-15",
+      "limitation": "Selected strike OI only; no price trend, full-chain breadth or backtested turning-point validation",
+      "selected_ce_oi": 144209065.0,
+      "selected_contracts": 24,
+      "selected_pcr": 1.33082785,
+      "selected_pe_oi": 191917440.0,
+      "state": "NEUTRAL_OI_IMBALANCE",
+      "underlying": "NIFTY"
+    }
+  ]
+}
