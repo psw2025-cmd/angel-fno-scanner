@@ -129,6 +129,22 @@ def _qualified_table() -> str:
     return f"`{project}.{dataset}.{table}`"
 
 
+def ensure_lock_table(client) -> None:
+    """Create the paper-cycle lock table if it is missing. Idempotent."""
+    table_id = _qualified_table().strip("`")
+    schema = [
+        bigquery.SchemaField("lock_key", "STRING", mode="REQUIRED"),
+        bigquery.SchemaField("acquired_at", "TIMESTAMP", mode="REQUIRED"),
+        bigquery.SchemaField("owner_id", "STRING", mode="REQUIRED"),
+        bigquery.SchemaField("lease_duration_sec", "INT64", mode="REQUIRED"),
+    ]
+    table = bigquery.Table(table_id, schema=schema)
+    try:
+        client.create_table(table, exists_ok=True)
+    except Exception as exc:
+        raise PublicationLeaseError(f"failed to ensure lock table {table_id}") from exc
+
+
 def _script(decision_sql: str) -> str:
     table = _qualified_table()
     return f"""
@@ -250,10 +266,11 @@ def acquire_production_lease(client=None, *, now: datetime.datetime | None = Non
         raise PublicationLeaseError("publication lease requires WRITER_ID=market_bot")
     lock_key = cycle_lock_key(now)
     lease_seconds = int(os.getenv("PUBLICATION_LEASE_SECONDS") or "900")
+    bq = client or _client()
+    ensure_lock_table(bq)
     job = bigquery.QueryJobConfig(query_parameters=_query_params(
         lock_key, writer_id, run_id, lease_seconds
     ))
-    bq = client or _client()
     rows = list(bq.query(lease_script(), job_config=job).result())
     if len(rows) != 1:
         raise PublicationLeaseError("publication lease script did not return one decision")
